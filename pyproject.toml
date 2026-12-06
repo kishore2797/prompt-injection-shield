@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-injection-shield"
+version = "0.1.0"
+description = "Zero-dependency Python 3 prompt-injection detector, untrusted-content fencer, and precision/recall/F1 evaluation suite."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Kishore K", email = "kishorek1127@gmail.com" }]
+dependencies = []
